@@ -1,27 +1,27 @@
 # Hi, I'm GM-HZ 👋
 
-**Building an open ecosystem for AI agents**
+**Building for the AI Agent Ecosystem**
 
-I build tools that help AI agents work across apps and devices. I'm especially interested in how people can bring the tools and skills they already use to a new agent or a new device.
+I build **plugins**, **productivity tools**, and **user interfaces** that make AI agents easier to work with.
 
-我在探索一个开放的智能体生态。比如，在电脑上给智能体配置好工具、教会它一项技能后，换到手机上，哪些能力可以直接复用？哪些操作需要重新授权？这是我做这些项目时一直在想的问题。
+我围绕 Agent 生态做插件、效率工具和交互界面。灵感常来自日常使用中的小麻烦，比如长对话里丢了一条关键要求，同一套操作每天都要重做，或者手机上弹出授权请求时，看不清 Agent 接下来要做什么。
 
-## Projects
+## What I'm building
 
-| Project | What I'm building |
-| --- | --- |
-| [Mobile Harness](https://github.com/GM-HZ/mobile-harness) | A home for DeepSeek Harness on HarmonyOS phones, with tools, skills, sessions, and permission controls. [See the app](https://gm-hz.github.io/mobile-harness/). |
-| [Agent DAG Workflow](https://github.com/GM-HZ/agent-dag-workflow) | A way to combine existing tools and skills into reusable workflows that agents can run, resume, and replay. [Try the demo](https://gm-hz.github.io/agent-dag-workflow/guide/quickstart.html). |
-| [NightShift](https://github.com/GM-HZ/nightshift) | An experiment in overnight coding. Give an agent a scoped task, then review its changes and verification results. |
+| Focus | Project | Try it |
+| --- | --- | --- |
+| **Plugins** | [Agent DAG Workflow](https://github.com/GM-HZ/agent-dag-workflow) turns tools and skills into reusable workflows. Its DeepSeek Harness plugin lets you edit a workflow on a canvas and inspect each step. | [Explore the plugin](https://github.com/GM-HZ/agent-dag-workflow/blob/main/docs/guide/dsh.md) |
+| **Productivity tools** | [NightShift](https://github.com/GM-HZ/nightshift) runs a coding task overnight and records the changes and checks for review the next morning. | [See how it works](https://github.com/GM-HZ/nightshift/blob/main/README.zh-CN.md) |
+| **Agent UI** | [Mobile Harness](https://github.com/GM-HZ/mobile-harness) brings DeepSeek Harness to HarmonyOS phones. Resume a session, work with files, and approve tool calls from your phone. | [See the app](https://gm-hz.github.io/mobile-harness/) |
 
-## What I'm exploring
+## On my workbench
 
-- **Tools and skills** — How can different agents share capabilities without tying them to a single app?
-- **Mobile agents** — How can people start a task on one device and pick it up on another while staying in control of permissions?
-- **Language models** — How do training and inference choices affect an agent's ability to select and use tools?
+长对话被压缩后，Agent 能不能在需要时找回用户的原话？我最近在用上下文插件测试这个问题。
+
+我用同一组问题对比开启和关闭插件时的回答，检查找回了哪些要求，以及多用了多少输入 token。我也在探索怎样把引用来源显示在界面里，让人能看见 Agent 依据了哪条记录，及时纠正过时的决定。
 
 ## Learning in public
 
-在 [LLM Study](https://github.com/GM-HZ/llm_study) 里，我用中文整理大语言模型的训练与推理笔记，把数学推导、源码和小实验放在一起。
+I study how language models train and generate text, and share my notes and experiments in Chinese.
 
-[MiniMind · 24 章训练课程](https://github.com/GM-HZ/llm_study/blob/main/study/minimind/README.md)　·　[nano-vLLM · 推理引擎入门](https://github.com/GM-HZ/llm_study/blob/main/study/nano-vllm/docs/chapters/01-llm-inference-overview.md)
+[LLM Study](https://github.com/GM-HZ/llm_study) · [MiniMind 训练课程](https://github.com/GM-HZ/llm_study/blob/main/study/minimind/README.md) · [nano-vLLM 推理引擎入门](https://github.com/GM-HZ/llm_study/blob/main/study/nano-vllm/docs/chapters/01-llm-inference-overview.md)
